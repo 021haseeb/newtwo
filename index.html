@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<!-- Font Awesome removed: using PNG icons instead -->
 
 <style>
 body{
@@ -69,15 +69,21 @@ body{
 .icon{
     width:46px;
     height:46px;
-    border-radius:50%;
-    background:#5D8654;
-    color:#fff;
+    border-radius:0;
+    background:transparent;
     display:flex;
     align-items:center;
     justify-content:center;
-    font-size:21px;
     flex-shrink:0;
 }
+
+.icon img{
+    width:46px;
+    height:46px;
+    display:block;
+    object-fit:contain;
+}
+
 
 .info{
     margin-left:18px;
@@ -114,8 +120,9 @@ body{
 
     <div class="row">
         <div class="icon">
-            <i class="fa-solid fa-phone"></i>
+            <img src="phone.png" alt="Phone" />
         </div>
+
 
         <div class="info">
     <a href="tel:+18162412020" style="color:#444444;text-decoration:none;">
@@ -126,7 +133,8 @@ body{
 
     <div class="row">
         <div class="icon">
-            <i class="fa-solid fa-envelope"></i>
+            <img src="mail.png" alt="Mail" />
+
         </div>
 
         <div class="info">
@@ -138,7 +146,8 @@ body{
 
     <div class="row">
         <div class="icon">
-            <i class="fa-solid fa-globe"></i>
+            <img src="globe.png" alt="Globe" />
+
         </div>
 
         <div class="info">
@@ -150,7 +159,8 @@ body{
 
     <div class="row">
         <div class="icon">
-            <i class="fa-solid fa-location-dot"></i>
+            <img src="location.png" alt="Location" />
+
         </div>
 
         <div class="info address">
