@@ -90,11 +90,25 @@ body{
 .info {
     margin-left: 5px;
     padding-left: 5px;
-    border-left: 2px solid #367b3b;
+    border-left: none solid #367b3b;
     font-size: 9px;
     /* font-weight: 600; */
     color: #000000;
-    /* line-height: 1.4;*/}
+    /* line-height: 1.4;*/
+     position:relative;
+    
+    }
+    .info::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:50%;
+    transform:translateY(-50%);
+    width:2px;
+    height:10px; 
+    background:#367b3b;
+}
+    
 
 .address{
     line-height:1.3;
